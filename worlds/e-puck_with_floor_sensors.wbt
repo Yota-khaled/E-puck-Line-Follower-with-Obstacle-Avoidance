@@ -1,0 +1,82 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2023a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2023a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2023a/projects/objects/floors/protos/RectangleArena.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2023a/projects/robots/gctronic/e-puck/protos/E-puck.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2023a/projects/robots/gctronic/e-puck/protos/E-puckGroundSensors.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/samples/curriculum/protos/Obstacle.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/kitchen/breakfast/protos/CerealBox.proto"
+
+WorldInfo {
+}
+Viewpoint {
+  orientation 0.3074207750490824 -0.5493151748744708 -0.7770104926710136 4.926800192236753
+  position -0.7630494756598872 -1.7892600167412427 1.8312876815017154
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+}
+RectangleArena {
+  translation -0.03 -0.0373195 0
+  rotation 0 0 1 -2.094395307179586
+  floorSize 1.2 1.8
+  floorTileSize 1.2 1.8
+  floorAppearance PBRAppearance {
+    baseColorMap ImageTexture {
+      url [
+        "../oval_line.png"
+      ]
+    }
+    roughness 1
+    metalness 0
+  }
+}
+Obstacle {
+  translation -0.62 -0.18 0.025
+  name "obstacle(2)"
+}
+Obstacle {
+  translation -0.360789 0.178448 0.025
+  name "obstacle(1)"
+}
+Obstacle {
+  translation 0.268327 -0.184987 0.025
+  name "obstacle(4)"
+}
+Obstacle {
+  translation -0.496458 0.836302 0.025
+  name "obstacle(3)"
+}
+Obstacle {
+  translation 0.471749 0.167226 0.025
+  name "obstacle(5)"
+}
+E-puck {
+  translation -0.324157 -0.365091 -6.3962e-05
+  rotation 4.7505264926554354e-05 0.00017193420448752462 0.9999999840909394 -0.5369663896872598
+  controller "obstacle_avoider"
+  controllerArgs [
+    ""
+  ]
+  window "<generic>"
+  camera_width 160
+  camera_height 120
+  groundSensorsSlot [
+    E-puckGroundSensors {
+    }
+  ]
+}
+CerealBox {
+  translation 0.45196 -0.879221 -0.000392467
+  rotation -3.065249987250106e-08 -9.120849962061865e-05 0.9999999958405044 2.6237053071795864
+  name "cereal box(1)"
+  size 0.1 0.2 0.1
+}
+CerealBox {
+  translation 0.909979 0.00898652 -0.000392467
+  rotation -7.213199962494713e-05 -7.208359962519877e-05 0.9999999948004648 -2.0886853071795866
+  name "cereal box(2)"
+  size 0.1 0.2 0.1
+}
